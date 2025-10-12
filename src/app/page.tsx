@@ -3,7 +3,6 @@ import { SidebarTrigger } from "@/components/ui/sidebar";
 import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
 import { Projects } from "@/components/sections/projects";
-import { CodeExample } from "@/components/sections/code-example";
 import { Contact } from "@/components/sections/contact";
 
 export default function Home() {
@@ -19,7 +18,6 @@ export default function Home() {
         <Hero />
         <About />
         <Projects />
-        <CodeExample />
         <Contact />
       </main>
     </div>

@@ -9,17 +9,29 @@ export function Contact() {
           Ready for the Next Project? Let's Connect.
         </h2>
         <p className="max-w-2xl mx-auto text-lg text-muted-foreground mb-8 text-balance">
-          I am actively seeking challenges that require senior expertise in backend development using Node.js or TypeScript, and software architecture. Connect with me to discuss your project or a potential collaboration opportunity.
+          I am actively seeking challenges that require expertise in backend
+          development using Node.js or TypeScript, and software architecture.
+          Connect with me to discuss your project or a potential collaboration
+          opportunity.
         </p>
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
           <Button asChild size="lg" className="w-full sm:w-auto">
-            <a href="mailto:aliesky.perez.dev@gmail.com">
+            <a href="mailto:aliesky.perez@gmail.com">
               <Mail className="mr-2" />
               Email Me
             </a>
           </Button>
-          <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">
-            <a href="https://www.linkedin.com/in/aliesky-perez-591b98160/" target="_blank" rel="noopener noreferrer">
+          <Button
+            asChild
+            variant="outline"
+            size="lg"
+            className="w-full sm:w-auto"
+          >
+            <a
+              href="https://www.linkedin.com/in/alieskyperez/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Linkedin className="mr-2" />
               LinkedIn
             </a>

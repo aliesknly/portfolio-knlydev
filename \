@@ -1,0 +1,22 @@
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+
+export function CodeViews() {
+  return (
+    <>
+      <br />
+      <span className="text-accent">
+        {`class Developer implement FullStack {
+
+}`}
+      </span>
+      <p className="max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground mb-8 text-balance">
+        Over 10 years of experience transforming ideas into robust and scalable
+        digital solutions with Node.js, React, and NestJS.
+      </p>
+      <Button asChild size="lg" className="group">
+        <Link href="#projects">Contact me!</Link>
+      </Button>
+    </>
+  );
+}
