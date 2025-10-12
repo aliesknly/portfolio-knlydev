@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { MoveRight } from "lucide-react";
 import Link from "next/link";
 import { CodeViews } from "../ui/code-views";
 
@@ -12,11 +11,11 @@ export function Hero() {
       <CodeViews
         codeStart="class Developer implement FullStack {"
         codeChildren={
-          <p>
-            {`who I am():string {`}
-            <br />
-            <div className="px-10">return "</div>
-          </p>
+          <>
+            <p>{`who_I_am():string {`}</p>
+
+            <p className="px-10">return "</p>
+          </>
         }
         codeChildrenEnd={
           <div className="px-10">
@@ -37,13 +36,13 @@ export function Hero() {
       </CodeViews>
       <CodeViews
         codeStart=""
-        codeChildren="start():Connect Me {"
+        codeChildren="start():Connect_Me {"
         codeChildrenEnd={<div className="px-10">{`}`}</div>}
         codeClose="}"
       >
         <div className="px-20">
           <Button asChild size="lg" className="group">
-            <Link href="#projects">Contact me!</Link>
+            <Link href="#contact">Contact me!</Link>
           </Button>
         </div>
       </CodeViews>

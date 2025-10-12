@@ -10,7 +10,7 @@ interface CodeViewsProps {
 
 function CodeBlock({ codeText }: { codeText: ReactNode }) {
   return (
-    <h1 className="text-left  text-gray-600 text-3xl md:text-4xl font-bold tracking-tighter mb-4 text-balance">
+    <h1 className="text-left  text-gray-500 opacity-30 text-3xl md:text-4xl font-bold tracking-tighter mb-4 text-balance">
       {codeText}
     </h1>
   );
